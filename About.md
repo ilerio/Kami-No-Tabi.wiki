@@ -1,4 +1,3 @@
-##_About:_
 Kami No Tabi (Journey Of The Gods) is an authentically-styled, educational Japanese game focusing on reinforcing basic syllabary. There are four main learning areas hiragana, katakana, the hiragana and katakana charts, and basic word formation. The story follows a god from Japanese folklore and his journey to the underworld in order to save his beloved.
 
 ##_Learning Objectives:_
