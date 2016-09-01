@@ -1,4 +1,4 @@
 - [Android (2.3.0 or Higher)](https://play.google.com/store/apps/details?id=com.UBCOJapaneseLanguageGames.KamiNoTabi)
-- [Windows x84](#)
-- [Mac x84](#)
+- [Windows x84](https://drive.google.com/open?id=0B2phRpsScnqKb3hpeVNQNk1KeE0)
+- [Mac x84](https://drive.google.com/open?id=0B2phRpsScnqKWHFtNHI4Ylc2ckE)
 - [Source Code](https://github.com/ilerio/Kami-No-Tabi)
