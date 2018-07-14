@@ -10,6 +10,3 @@
 
 ### _Information and Security_
 - [Information and Security](https://github.com/ilerio/Kami-No-Tabi/wiki/Information-and-Security)
-
-### _Play Kami No Tabi_
-It is recommended that you use the FierFox web browser. At this time Chrome is not supported. [play](ilerioyedele.xyz)
